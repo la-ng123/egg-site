@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="吃鸡蛋不吃黄——心理咨询主题创意演示页面，非真实心理咨询机构。" />
+  <title>吃鸡蛋不吃黄｜心理咨询主题演示</title>
+  <style>
+    :root{--ink:#25251f;--muted:#727265;--cream:#fffaf0;--paper:#fffdf8;--yellow:#f5c84c;--orange:#e98b43;--green:#687b55;--line:#e9e1cf;--shadow:0 18px 55px rgba(63,47,16,.10)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .topbar{height:42px;display:flex;align-items:center;justify-content:center;background:#303328;color:#fff8e7;font-size:12px;letter-spacing:.12em;padding:0 16px;text-align:center}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}
+    .brand{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.04em}
+    .brand-icon{width:44px;height:44px;border-radius:15px;background:var(--yellow);display:grid;place-items:center;box-shadow:inset 0 -4px 0 rgba(160,105,0,.12)}
+    .brand-icon svg{width:29px;height:29px}
+    nav{display:flex;gap:28px;color:#666657;font-size:14px}
+    nav a:hover{color:#bd762b}
+    .hero{display:grid;grid-template-columns:1.03fr .97fr;gap:50px;align-items:center;padding:76px 0 68px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .dot{width:7px;height:7px;background:var(--orange);border-radius:50%}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.12;letter-spacing:-.055em;margin:18px 0 20px;font-weight:900}
+    h1 span{color:#d58b2d;display:block}
+    .lead{font-size:17px;color:#6d6a5d;max-width:480px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:13px 22px;font-weight:750;font-size:14px;transition:.2s}
+    .btn-primary{background:#303328;color:white;box-shadow:0 8px 18px rgba(48,51,40,.14)}
+    .btn-primary:hover{transform:translateY(-2px);background:#444937}
+    .btn-light{border:1px solid var(--line);background:#fffdf8}
+    .hero-art{min-height:390px;border-radius:34px;background:linear-gradient(145deg,#f7d76f,#f3b84e 58%,#e99b48);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:var(--shadow)}
+    .sun{position:absolute;width:285px;height:285px;border-radius:50%;background:rgba(255,250,220,.38);right:-70px;top:-90px}
+    .oval{position:absolute;width:380px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);left:-115px;bottom:-110px;transform:rotate(-23deg)}
+    .egg{width:220px;height:280px;position:relative;z-index:1;filter:drop-shadow(0 20px 17px rgba(105,69,12,.18));transform:rotate(8deg)}
+    .egg svg{width:100%;height:100%}
+    .art-note{position:absolute;bottom:24px;right:25px;z-index:2;background:#fff9e9d9;padding:10px 15px;border-radius:15px;font-size:12px;font-weight:800;letter-spacing:.06em;color:#73511e}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;color:#777363;font-size:12px;letter-spacing:.12em}
+    .section{padding:76px 0}
+    .section-head{max-width:650px;margin:0 auto 36px;text-align:center}
+    .section-head h2{font-size:34px;letter-spacing:-.04em;margin:10px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:27px;min-height:205px;box-shadow:0 8px 28px rgba(63,47,16,.035)}
+    .card-icon{width:47px;height:47px;border-radius:15px;background:#f8edcf;display:grid;place-items:center;font-size:23px;margin-bottom:18px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .quote{background:#303328;color:#fff9e9;border-radius:28px;padding:42px 36px;text-align:center;position:relative;overflow:hidden}
+    .quote:before,.quote:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;width:260px;height:260px}
+    .quote:before{left:-130px;top:-160px}.quote:after{right:-130px;bottom:-180px}
+    .quote p{position:relative;margin:0 auto;max-width:680px;font-size:clamp(21px,3vw,30px);font-weight:800;line-height:1.5}
+    .quote small{position:relative;display:block;margin-top:15px;color:#d8d5c5;font-size:12px;letter-spacing:.12em}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+    .contact-panel{background:#fffdf8;border:1px solid var(--line);border-radius:24px;padding:30px}
+    .contact-panel h2{font-size:27px;margin:0 0 8px}
+    .contact-panel>p{color:var(--muted);margin:0 0 22px;font-size:14px}
+    .info{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:14px}
+    .info span:first-child{color:var(--muted)}
+    .demo-box{background:#f8f0dc;border:1px dashed #d6bd7c;border-radius:24px;padding:30px;display:flex;flex-direction:column;justify-content:center}
+    .demo-box .tag{font-size:11px;letter-spacing:.14em;color:#8a6c2d;font-weight:900}
+    .demo-box strong{font-size:21px;margin:12px 0 8px}
+    .demo-box p{font-size:14px;color:#766c55;margin:0}
+    footer{margin-top:35px;border-top:1px solid var(--line);padding:24px 0 35px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#8a8779;font-size:12px}
+    .disclaimer{max-width:720px}
+    @media(max-width:760px){.wrap{width:min(100% - 30px,560px)}header{padding:17px 0}nav{gap:14px;font-size:12px}.hero{grid-template-columns:1fr;gap:30px;padding:53px 0 45px}.hero-art{min-height:310px}.egg{width:175px;height:225px}.cards{grid-template-columns:1fr}.section{padding:56px 0}.contact{grid-template-columns:1fr}.section-head h2{font-size:29px}}
+    @media(max-width:420px){nav{gap:9px}.brand{font-size:14px}.brand-icon{width:38px;height:38px}.ticker{gap:12px;font-size:10px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">心理咨询主题创意演示 · 非真实心理咨询机构</div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#home" aria-label="吃鸡蛋不吃黄首页">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 4C12.6 4 8 15.3 8 23.1 8 31 13.3 36 20 36s12-5 12-12.9C32 15.3 27.4 4 20 4Z" fill="#fff9e8" stroke="#9b6a16" stroke-width="1.8"/><path d="M13 22c1.4-6 4-9 7-11" stroke="#e6b84b" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span>吃鸡蛋不吃黄</span>
+      </a>
+      <nav aria-label="主导航"><a href="#about">服务理念</a><a href="#menu">服务内容</a><a href="#contact">联系信息</a></nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div>
+          <div class="eyebrow"><i class="dot"></i> EGG WHITE CLUB</div>
+          <h1>吃鸡蛋，<span>不吃黄。</span></h1>
+          <p class="lead">认真倾听每一种情绪与想法。这里是一个心理咨询主题的创意演示页面，不提供真实心理诊断、治疗或危机干预服务。</p>
+          <div class="actions"><a class="btn btn-primary" href="#about">了解页面</a><a class="btn btn-light" href="#contact">查看联系信息</a></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="暖黄色背景上的卡通鸡蛋插画">
+          <div class="sun"></div><div class="oval"></div>
+          <div class="egg"><svg viewBox="0 0 220 280" fill="none"><path d="M110 10C63 10 24 107 24 173c0 61 35 96 86 96s86-35 86-96C196 107 157 10 110 10Z" fill="#fffdf3" stroke="#a66f1e" stroke-width="4"/><path d="M73 147c9-10 20-10 29 0M119 147c9-10 20-10 29 0" stroke="#51432c" stroke-width="6" stroke-linecap="round"/><path d="M99 175c7 8 25 8 32 0" stroke="#d98949" stroke-width="5" stroke-linecap="round"/><circle cx="77" cy="166" r="5" fill="#edb4a0"/><circle cx="151" cy="166" r="5" fill="#edb4a0"/><path d="M55 70c8-13 18-21 28-26" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/></svg></div>
+          <div class="art-note">蛋黄？今天先不了。</div>
+        </div>
+      </section>
+
+      <div class="ticker"><span>不争论</span><span>不浪费</span><span>尊重口味</span><span>快乐吃蛋</span></div>
+
+      <section class="section" id="about">
+        <div class="section-head"><div class="eyebrow">OUR LITTLE PHILOSOPHY</div><h2>每一种感受都值得被倾听</h2><p>情绪体验因人而异。我们倡导尊重、倾听与理解；本页面仅作创意展示，不构成专业心理服务。</p></div>
+        <div class="cards" id="menu">
+          <article class="card"><div class="card-icon">🥚</div><h3>认真倾听</h3><p>给表达留出空间，不急着评判或下结论。</p></article>
+          <article class="card"><div class="card-icon">🍳</div><h3>尊重差异</h3><p>每个人的经历不同，感受也不必完全相同。</p></article>
+          <article class="card"><div class="card-icon">🤝</div><h3>温和沟通</h3><p>以尊重为前提，鼓励清晰、平和地表达。</p></article>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:0">
+        <div class="quote"><p>“先听见自己的感受，<br>再慢慢找到适合自己的方向。”</p><small>— 页面主题文案</small></div>
+      </section>
+
+      <section class="section" id="contact" style="padding-top:0">
+        <div class="contact">
+          <div class="contact-panel">
+            <div class="eyebrow"><i class="dot"></i> CONTACT DETAILS</div>
+            <h2>联系信息</h2>
+            <p>本页面为个人创意演示。以下号码是页面所有者提供的个人联系电话，不代表真实心理咨询机构。</p>
+            <div class="info"><span>页面名称</span><strong>吃鸡蛋不吃黄</strong></div>
+            <div class="info"><span>页面展示时间</span><strong>全天 24 小时</strong></div>
+            <div class="info"><span>页面主题</span><strong>心理咨询主题演示</strong></div>
+            <div class="info"><span>联系电话</span><strong><a href="tel:18384730180">18384730180</a></strong></div>
+          </div>
+          <div class="demo-box">
+            <span class="tag">DEMO NOTICE / 演示说明</span>
+            <strong>个人联系号码（请谨慎拨打）</strong>
+            <p>电话 18384730180 是页面所有者提供的个人号码。页面全天展示不代表有人 24 小时接听。本站并非真实心理咨询机构，不提供诊断、治疗、心理危机干预或专业咨询服务。请勿将本页面当作医疗或心理健康服务入口。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 吃鸡蛋不吃黄 · 个人创意演示页面</span>
+      <span class="disclaimer">本页面为虚构创意演示，不代表真实企业或心理咨询服务。联系电话为页面所有者主动提供的个人号码；公开后可能被任何访问者看到。营业时间仅为页面展示信息，不代表全天有人接听。</span>
+    </footer>
+  </div>
+</body>
+</html>
